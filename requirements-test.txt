@@ -2,3 +2,5 @@
 # homeassistant 2026.9.4 (bump both together, together with hacs.json's
 # minimum "homeassistant" version if new HA APIs get used).
 pytest-homeassistant-custom-component==0.13.367
+# Not pinned by the plugin; newer releases drop a function it patches.
+habluetooth==7.1.2
