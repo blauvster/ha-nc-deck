@@ -1,0 +1,13 @@
+{
+  "domain": "nextcloud_deck",
+  "name": "Nextcloud Deck",
+  "after_dependencies": ["frontend"],
+  "codeowners": ["@blauvster"],
+  "config_flow": true,
+  "dependencies": ["http", "websocket_api"],
+  "documentation": "https://github.com/blauvster/ha-nc-deck",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/blauvster/ha-nc-deck/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
