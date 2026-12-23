@@ -4,6 +4,10 @@ Versions follow [Semantic Versioning](https://semver.org/). The version in
 `custom_components/nextcloud_deck/manifest.json` is the source of truth.
 Releases are GitHub releases tagged `vX.Y.Z`, which is what HACS installs.
 
+## 0.1.1 — 2026-12-22
+
+- Add an integration icon, shown by Home Assistant 2026.3 and later.
+
 ## 0.1.0 — 2026-12-22
 
 First release.
